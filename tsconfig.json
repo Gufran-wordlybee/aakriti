@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@repo/types": ["packages/types"],
+      "@repo/utils": ["packages/utils"]
+    }
+  }
+}
