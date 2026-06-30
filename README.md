@@ -1,7 +1,4 @@
 # aakriti
-[![Ask DeepWiki](https://devin.ai/assets/askdeepwiki.png)](https://deepwiki.com/Crazeecoder01/aakriti)
-
-
 
 ## Key Features
 
